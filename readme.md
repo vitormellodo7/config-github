@@ -20,11 +20,23 @@ git status
 
 adicionar arquivos:
 ```
+git add
+```
 Criar checkpoint:
 ```
 git commit -m 'primeiro commit'
 ```
-Adicionar arquivo:
+adicionar o repositório do git hub :
+```
+git remote add origin url_do_repositorio_no_github
+```
+definir a branch main :
+```
+git branch -M main
+```
+enviar arquivos:
+```
+git push -u origin main
 ```
 
 
